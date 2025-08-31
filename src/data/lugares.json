@@ -1,0 +1,194 @@
+[
+  {
+    "id": "catedral_leon",
+    "nombre": "Catedral de León",
+    "categoría": "Patrimonio Colonial",
+    "departamento": "León",
+    "lat": 12.4379,
+    "lng": -86.8803,
+    "descripcion": "La Catedral Basílica de la Asunción es Patrimonio de la Humanidad.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Catedral_de_Leon_Nicaragua.jpg/320px-Catedral_de_Leon_Nicaragua.jpg"
+    ]
+  },
+  {
+    "id": "volcan_masaya",
+    "nombre": "Volcán Masaya",
+    "categoría": "Parque Nacional",
+    "departamento": "Masaya",
+    "lat": 11.9842,
+    "lng": -86.1611,
+    "descripcion": "El Parque Nacional Volcán Masaya es uno de los volcanes más activos de Nicaragua.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Masaya_volcano_Nicaragua.jpg/320px-Masaya_volcano_Nicaragua.jpg"
+    ]
+  },
+  {
+    "id": "ruinas_leon_viejo",
+    "nombre": "Ruinas de León Viejo",
+    "categoría": "Patrimonio Arqueológico",
+    "departamento": "León",
+    "lat": 12.4333,
+    "lng": -86.6167,
+    "descripcion": "Fundada en 1524 y abandonada en 1610, es la primera capital de Nicaragua y Patrimonio de la Humanidad.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Le%C3%B3n_Viejo.jpg/320px-Le%C3%B3n_Viejo.jpg"
+    ]
+  },
+  {
+    "id": "isletas_granada",
+    "nombre": "Isletas de Granada",
+    "categoría": "Atractivo Natural",
+    "departamento": "Granada",
+    "lat": 11.9667,
+    "lng": -85.95,
+    "descripcion": "Archipiélago de 365 islas en el Lago Cocibolca, ideales para ecoturismo y actividades acuáticas.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Isletas_de_Granada.jpg/320px-Isletas_de_Granada.jpg"
+    ]
+  },
+  {
+    "id": "volcan_mombacho",
+    "nombre": "Volcán Mombacho",
+    "categoría": "Reserva Natural",
+    "departamento": "Granada",
+    "lat": 11.8833,
+    "lng": -85.9667,
+    "descripcion": "Volcán inactivo con senderos ecológicos y vistas panorámicas del Lago Cocibolca.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Volc%C3%A1n_Mombacho.jpg/320px-Volc%C3%A1n_Mombacho.jpg"
+    ]
+  },
+  {
+    "id": "islas_maiz",
+    "nombre": "Islas del Maíz",
+    "categoría": "Destino Caribeño",
+    "departamento": "RAAS",
+    "lat": 13.1667,
+    "lng": -82.0,
+    "descripcion": "Islas tropicales en el Caribe nicaragüense, perfectas para buceo y relajación.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Islas_del_Ma%C3%ADz.jpg/320px-Islas_del_Ma%C3%ADz.jpg"
+    ]
+  },
+  {
+    "id": "granada",
+    "nombre": "Granada",
+    "categoría": "Ciudad Colonial",
+    "departamento": "Granada",
+    "lat": 11.9333,
+    "lng": -85.9667,
+    "descripcion": "Una de las ciudades coloniales más antiguas de América, con arquitectura histórica y rica cultura.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Granada_Nicaragua.jpg/320px-Granada_Nicaragua.jpg"
+    ]
+  },
+  {
+    "id": "san_juan_del_sur",
+    "nombre": "San Juan del Sur",
+    "categoría": "Destino Playero",
+    "departamento": "Rivas",
+    "lat": 11.25,
+    "lng": -85.8833,
+    "descripcion": "Famoso por sus playas ideales para surfistas y su ambiente relajado.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/San_Juan_del_Sur.jpg/320px-San_Juan_del_Sur.jpg"
+    ]
+  },
+  {
+    "id": "ometepe",
+    "nombre": "Isla de Ometepe",
+    "categoría": "Reserva de la Biosfera",
+    "departamento": "Rivas",
+    "lat": 11.5,
+    "lng": -85.5667,
+    "descripcion": "Isla formada por dos volcanes gemelos, rica en biodiversidad y patrimonio cultural.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ometepe.jpg/320px-Ometepe.jpg"
+    ]
+  },
+  {
+    "id": "volcan_san_cristobal",
+    "nombre": "Volcán San Cristóbal",
+    "categoría": "Atractivo Natural",
+    "departamento": "Chinandega",
+    "lat": 12.8683,
+    "lng": -87.0142,
+    "descripcion": "El volcán más alto de Nicaragua, activo y con senderos para excursionistas.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Volc%C3%A1n_San_Crist%C3%B3bal.jpg/320px-Volc%C3%A1n_San_Crist%C3%B3bal.jpg"
+    ]
+  },
+  {
+    "id": "fortaleza_coyotepe",
+    "nombre": "Fortaleza El Coyotepe",
+    "categoría": "Monumento Histórico",
+    "departamento": "Masaya",
+    "lat": 11.9667,
+    "lng": -86.1,
+    "descripcion": "Construida en la época de la Segunda Guerra Mundial, utilizada como prisión política.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Fortaleza_El_Coyotepe.jpg/320px-Fortaleza_El_Coyotepe.jpg"
+    ]
+  },
+  {
+    "id": "convento_san_francisco",
+    "nombre": "Convento de San Francisco",
+    "categoría": "Monumento Colonial",
+    "departamento": "Granada",
+    "lat": 11.9333,
+    "lng": -85.95,
+    "descripcion": "Fundado en 1529, es uno de los edificios coloniales más antiguos de Nicaragua.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Convento_de_San_Francisco.jpg/320px-Convento_de_San_Francisco.jpg"
+    ]
+  },
+  {
+    "id": "plaza_revolucion",
+    "nombre": "Plaza de la Revolución",
+    "categoría": "Sitio Histórico",
+    "departamento": "Managua",
+    "lat": 12.1364,
+    "lng": -86.2511,
+    "descripcion": "Centro político e histórico de Nicaragua, rodeada de importantes edificios gubernamentales.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Plaza_de_la_Revolucion_Managua.jpg/320px-Plaza_de_la_Revolucion_Managua.jpg"
+    ]
+  },
+  {
+    "id": "laguna_de_apoyeque",
+    "nombre": "Laguna de Apoyeque",
+    "categoría": "Atractivo Natural",
+    "departamento": "Managua",
+    "lat": 12.2056,
+    "lng": -86.2653,
+    "descripcion": "Crater de volcán extinto, ideal para caminatas y observación de aves.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Laguna_de_Apoyeque.jpg/320px-Laguna_de_Apoyeque.jpg"
+    ]
+  },
+  {
+    "id": "archipielago_solentiname",
+    "nombre": "Archipiélago de Solentiname",
+    "categoría": "Monumento Natural",
+    "departamento": "Río San Juan",
+    "lat": 11.5,
+    "lng": -84.5,
+    "descripcion": "Conjunto de islas en el Lago Cocibolca, conocido por su arte primitivista y biodiversidad.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Archipi%C3%A9lago_de_Solentiname.jpg/320px-Archipi%C3%A9lago_de_Solentiname.jpg"
+    ]
+  },
+  {
+    "id": "refugio_guatuzos",
+    "nombre": "Refugio de Vida Silvestre Los Guatuzos",
+    "categoría": "Reserva Natural",
+    "departamento": "Río San Juan",
+    "lat": 11.0,
+    "lng": -83.5,
+    "descripcion": "Área protegida en la frontera con Costa Rica, rica en flora y fauna tropical.",
+    "imágenes": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Refugio_Los_Guatuzos.jpg/320px-Refugio_Los_Guatuzos.jpg"
+    ]
+  }
+]

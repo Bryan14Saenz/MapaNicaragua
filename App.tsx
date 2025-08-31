@@ -1,20 +1,60 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import { NavigationContainer } from "@react-navigation/native";
+import { Text, View, StyleSheet } from "react-native";
+import { Ionicons } from "@expo/vector-icons";
+import MapStack from "./src/screen/MapStack";
 
-export default function App() {
+const Tab = createBottomTabNavigator();
+
+function ExploreScreen() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View style={styles.centered}>
+      <Text style={styles.title}>Modo Explorador (pronto)</Text>
     </View>
   );
 }
 
+function EduScreen() {
+  return (
+    <View style={styles.centered}>
+      <Text style={styles.title}>Modo Educativo (pronto)</Text>
+    </View>
+  );
+}
+
+export default function App() {
+  return (
+    <NavigationContainer>
+      <Tab.Navigator
+        screenOptions={({ route }) => ({
+          tabBarIcon: ({ color, size }) => {
+            let iconName: "map" | "search" | "school";
+
+            if (route.name === "Mapa") iconName = "map";
+            else if (route.name === "Explorar") iconName = "search";
+            else if (route.name === "Educativo") iconName = "school";
+            else iconName = "map"; // default icon
+
+            return <Ionicons name={iconName} size={size} color={color} />;
+          },
+        })}
+      >
+        <Tab.Screen name="Mapa" component={MapStack} />
+        <Tab.Screen name="Explorar" component={ExploreScreen} />
+        <Tab.Screen name="Educativo" component={EduScreen} />
+      </Tab.Navigator>
+    </NavigationContainer>
+  );
+}
+
 const styles = StyleSheet.create({
-  container: {
+  centered: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  title: {
+    fontSize: 14,
+    fontWeight: "bold",
   },
 });
