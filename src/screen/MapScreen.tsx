@@ -23,10 +23,25 @@ export default function MapScreen({ navigation }: any) {
   });
 
   const markersJS = filtered
-    .map(
-      (site) =>
-        `L.marker([${site.lat}, ${site.lng}]).addTo(map).bindPopup('<b><i>${site.nombre}</i> </b>(${site.departamento})<br><b>${site.categoría}</b><br>${site.descripcion}<br>');`
-    )
+    .map((site) => {
+      const buttonStyle = [
+        "background: #2563eb;",
+        "color: #fff;",
+        "border: none;",
+        "border-radius: 6px;",
+        "padding: 8px 16px;",
+        "font-size: 15px;",
+        "font-weight: bold;",
+        "cursor: pointer;",
+        "margin-top: 8px;",
+        "box-shadow: 0 2px 6px rgba(0,0,0,0.15);",
+        "transition: background 0.2s;",
+      ].join(" ");
+      const popupContent = `<b><i>${site.nombre}</i></b> (${site.departamento})<br><b>${site.categoría}</b><br>${site.descripcion}<br><br><button style='${buttonStyle}' onclick="window.ReactNativeWebView.postMessage('site:${site.id}')">Ver detalles</button>`;
+      return `L.marker([${site.lat}, ${
+        site.lng
+      }]).addTo(map).bindPopup('${popupContent.replace(/'/g, "&#39;")}')`;
+    })
     .join("\n");
 
   const leafletHTML = `
@@ -35,16 +50,34 @@ export default function MapScreen({ navigation }: any) {
     <head>
       <meta name='viewport' content='width=device-width, initial-scale=1.0'>
       <link rel='stylesheet' href='https://unpkg.com/leaflet/dist/leaflet.css'/>
-      <style> #map { height: 100vh; width: 100vw; } body { margin:0; padding:0; } </style>
+      <style>
+        #map { height: 100vh; width: 100vw; } body { margin:0; padding:0; }
+        .ver-detalle-btn {
+          background: #2563eb !important;
+          color: #fff !important;
+          border: none !important;
+          border-radius: 6px !important;
+          padding: 8px 16px !important;
+          font-size: 15px !important;
+          font-weight: bold !important;
+          cursor: pointer !important;
+          margin-top: 8px !important;
+          box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+          transition: background 0.2s !important;
+        }
+        .ver-detalle-btn:hover {
+          background: #1e40af !important;
+        }
+      </style>
     </head>
     <body>
       <div id='map'></div>
       <script src='https://unpkg.com/leaflet/dist/leaflet.js'></script>
       <script>
-        var map = L.map('map').setView([12.8654, -85.2072], 7);
+    var map = L.map('map', { zoomControl: false }).setView([12.8654, -85.2072], 7);
         L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
           maxZoom: 14,
-          attribution: '© OpenStreetMap'
+          attribution: '© OpenStreetMap',
         }).addTo(map);
         ${markersJS}
       </script>
@@ -60,6 +93,16 @@ export default function MapScreen({ navigation }: any) {
         style={styles.map}
         javaScriptEnabled={true}
         domStorageEnabled={true}
+        onMessage={(event) => {
+          const msg = event.nativeEvent.data;
+          if (msg.startsWith("site:")) {
+            const siteId = msg.replace("site:", "");
+            const siteObj = lugares.find((l) => l.id === siteId);
+            if (siteObj) {
+              navigation.navigate("Detalle", { site: siteObj });
+            }
+          }
+        }}
       />
       <View style={styles.searchBar}>
         <TextInput
