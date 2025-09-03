@@ -6,20 +6,20 @@ import { Picker } from "@react-native-picker/picker";
 
 export default function MapScreen({ navigation }: any) {
   const [query, setQuery] = useState("");
-  const [categoria, setCategoria] = useState<string>("");
+  const [categoría, setCategoría] = useState<string>("");
   const [departamento, setDepartamento] = useState<string>("");
 
   // Obtener categorías y departamentos únicos
-  const categorias = Array.from(new Set(lugares.map((l) => l.categoría)));
+  const categorías = Array.from(new Set(lugares.map((l) => l.categoría)));
   const departamentos = Array.from(new Set(lugares.map((l) => l.departamento)));
 
   const filtered = lugares.filter((site) => {
     const matchNombre = site.nombre.toLowerCase().includes(query.toLowerCase());
-    const matchCategoria = categoria ? site.categoría === categoria : true;
+    const matchCategoría = categoría ? site.categoría === categoría : true;
     const matchDepartamento = departamento
       ? site.departamento === departamento
       : true;
-    return matchNombre && matchCategoria && matchDepartamento;
+    return matchNombre && matchCategoría && matchDepartamento;
   });
 
   const markersJS = filtered
@@ -69,12 +69,12 @@ export default function MapScreen({ navigation }: any) {
           onChangeText={setQuery}
         />
         <Picker
-          selectedValue={categoria}
+          selectedValue={categoría}
           style={styles.picker}
-          onValueChange={(itemValue) => setCategoria(itemValue)}
+          onValueChange={(itemValue) => setCategoría(itemValue)}
         >
           <Picker.Item label="Todas las categorías" value="" />
-          {categorias.map((cat) => (
+          {categorías.map((cat) => (
             <Picker.Item key={cat} label={cat} value={cat} />
           ))}
         </Picker>
@@ -101,7 +101,7 @@ const styles = StyleSheet.create({
   map: {
     display: "flex",
     flex: 1,
-    minHeight: 100,
+    minHeight: 500,
   },
   searchBar: {
     position: "absolute",
@@ -112,17 +112,20 @@ const styles = StyleSheet.create({
   },
   input: {
     flex: 1,
-    backgroundColor: "white",
+    height: 50,
+    marginRight: 4,
     paddingHorizontal: 12,
+    borderRadius: 12,
+    backgroundColor: "white",
   },
   picker: {
+    overflow: "hidden",
+    fontWeight: "bold",
     height: 50,
     width: 160,
     marginLeft: 4,
-    backgroundColor: "#f3f4f6",
     borderRadius: 12,
-    overflow: "hidden",
     color: "#4B5563",
-    fontWeight: "bold",
+    backgroundColor: "#f3f4f6",
   },
 });

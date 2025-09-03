@@ -1,6 +1,6 @@
 [
   {
-    "id": "catedral_leon",
+    "id": "catedral leon",
     "nombre": "Catedral de León",
     "categoría": "Patrimonio Colonial",
     "departamento": "León",
@@ -12,7 +12,7 @@
     ]
   },
   {
-    "id": "volcan_masaya",
+    "id": "volcan masaya",
     "nombre": "Volcán Masaya",
     "categoría": "Parque Nacional",
     "departamento": "Masaya",
@@ -24,7 +24,7 @@
     ]
   },
   {
-    "id": "ruinas_leon_viejo",
+    "id": "ruinas leon viejo",
     "nombre": "Ruinas de León Viejo",
     "categoría": "Patrimonio Arqueológico",
     "departamento": "León",
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "id": "isletas_granada",
+    "id": "isletas granada",
     "nombre": "Isletas de Granada",
     "categoría": "Atractivo Natural",
     "departamento": "Granada",
@@ -48,7 +48,7 @@
     ]
   },
   {
-    "id": "volcan_mombacho",
+    "id": "volcan mombacho",
     "nombre": "Volcán Mombacho",
     "categoría": "Reserva Natural",
     "departamento": "Granada",
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "id": "islas_maiz",
+    "id": "islas maiz",
     "nombre": "Islas del Maíz",
     "categoría": "Destino Caribeño",
     "departamento": "RAAS",
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "id": "san_juan_del_sur",
+    "id": "san juan del sur",
     "nombre": "San Juan del Sur",
     "categoría": "Destino Playero",
     "departamento": "Rivas",
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "id": "volcan_san_cristobal",
+    "id": "volcan san cristobal",
     "nombre": "Volcán San Cristóbal",
     "categoría": "Atractivo Natural",
     "departamento": "Chinandega",
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "id": "fortaleza_coyotepe",
+    "id": "fortaleza coyotepe",
     "nombre": "Fortaleza El Coyotepe",
     "categoría": "Monumento Histórico",
     "departamento": "Masaya",
@@ -132,7 +132,7 @@
     ]
   },
   {
-    "id": "convento_san_francisco",
+    "id": "convento san francisco",
     "nombre": "Convento de San Francisco",
     "categoría": "Monumento Colonial",
     "departamento": "Granada",
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "id": "plaza_revolucion",
+    "id": "plaza revolucion",
     "nombre": "Plaza de la Revolución",
     "categoría": "Sitio Histórico",
     "departamento": "Managua",
@@ -156,7 +156,7 @@
     ]
   },
   {
-    "id": "laguna_de_apoyeque",
+    "id": "laguna de apoyeque",
     "nombre": "Laguna de Apoyeque",
     "categoría": "Atractivo Natural",
     "departamento": "Managua",
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "id": "archipielago_solentiname",
+    "id": "archipielago solentiname",
     "nombre": "Archipiélago de Solentiname",
     "categoría": "Monumento Natural",
     "departamento": "Río San Juan",
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "id": "refugio_guatuzos",
+    "id": "refugio guatuzos",
     "nombre": "Refugio de Vida Silvestre Los Guatuzos",
     "categoría": "Reserva Natural",
     "departamento": "Río San Juan",

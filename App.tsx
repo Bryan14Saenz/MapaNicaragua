@@ -6,6 +6,12 @@ import MapStack from "./src/screen/MapStack";
 
 const Tab = createBottomTabNavigator();
 
+interface TabBarIconProps {
+  readonly route: any;
+  readonly color: string;
+  readonly size: number;
+}
+
 function ExploreScreen() {
   return (
     <View style={styles.centered}>
@@ -22,21 +28,25 @@ function EduScreen() {
   );
 }
 
+function TabBarIcon({ route, color, size }: TabBarIconProps) {
+  let iconName: "map" | "search" | "school";
+
+  if (route.name === "Mapa") iconName = "map";
+  else if (route.name === "Explorar") iconName = "search";
+  else if (route.name === "Educativo") iconName = "school";
+  else iconName = "map"; // default icon
+
+  return <Ionicons name={iconName} size={size} color={color} />;
+}
+
 export default function App() {
   return (
     <NavigationContainer>
       <Tab.Navigator
         screenOptions={({ route }) => ({
-          tabBarIcon: ({ color, size }) => {
-            let iconName: "map" | "search" | "school";
-
-            if (route.name === "Mapa") iconName = "map";
-            else if (route.name === "Explorar") iconName = "search";
-            else if (route.name === "Educativo") iconName = "school";
-            else iconName = "map"; // default icon
-
-            return <Ionicons name={iconName} size={size} color={color} />;
-          },
+          tabBarIcon: (props) => (
+            <TabBarIcon route={route} color={props.color} size={props.size} />
+          ),
         })}
       >
         <Tab.Screen name="Mapa" component={MapStack} />
