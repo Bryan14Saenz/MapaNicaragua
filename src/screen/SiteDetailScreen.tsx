@@ -3,7 +3,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useFavorites } from "../favorites/FavoritesContext";
 import { Video, ResizeMode } from "expo-av";
 
-export default function SiteDetailScreen({ route }: any) {
+export default function SiteDetailScreen({ route, navigation }: any) {
   const { site } = route.params;
   const { isFavorite, toggleFavorite } = useFavorites();
   const fav = isFavorite(site.id);
@@ -64,6 +64,27 @@ export default function SiteDetailScreen({ route }: any) {
           ))}
         </View>
       )}
+
+      {/* Accesos al Modo Educativo */}
+      <View style={styles.eduContainer}>
+        <Text style={styles.eduTitle}>Modo Educativo</Text>
+        <View style={{ flexDirection: "row", gap: 10 }}>
+          <TouchableOpacity
+            style={[styles.eduButton, { backgroundColor: "#2563eb" }]}
+            onPress={() => navigation.navigate("Educativo", { screen: "Timeline", params: { siteId: site.id } })}
+          >
+            <Ionicons name="time" size={18} color="#fff" />
+            <Text style={styles.eduButtonText}>Línea de tiempo</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={[styles.eduButton, { backgroundColor: "#16a34a" }]}
+            onPress={() => navigation.navigate("Educativo", { screen: "Quiz", params: { siteId: site.id } })}
+          >
+            <Ionicons name="help" size={18} color="#fff" />
+            <Text style={styles.eduButtonText}>Quiz</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
     </ScrollView>
   );
 }
@@ -105,6 +126,32 @@ const styles = StyleSheet.create({
     backgroundColor: "#000",
     marginBottom: 10,
   },
+  eduContainer: {
+    padding: 14,
+    borderRadius: 12,
+    backgroundColor: "#fff",
+    marginTop: 4,
+    marginBottom: 24,
+    shadowColor: "#000",
+    shadowOpacity: 0.06,
+    shadowRadius: 5,
+    shadowOffset: { width: 0, height: 2 },
+    elevation: 1,
+  },
+  eduTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    marginBottom: 10,
+  },
+  eduButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    borderRadius: 10,
+  },
+  eduButtonText: { color: "#fff", fontWeight: "600" },
   favButton: {
     width: 42,
     height: 42,

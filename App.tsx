@@ -5,6 +5,8 @@ import { Ionicons } from "@expo/vector-icons";
 import MapStack from "./src/screen/MapStack";
 import FavoritesScreen from "./src/screen/FavoritesScreen";
 import { FavoritesProvider } from "./src/favorites/FavoritesContext";
+import EduStack from "./src/education/EduStack";
+import { EduProvider } from "./src/education/EduContext";
 
 const Tab = createBottomTabNavigator();
 
@@ -25,7 +27,7 @@ function ExploreScreen() {
 function EduScreen() {
   return (
     <View style={styles.centered}>
-      <Text style={styles.title}>Modo Educativo (pronto)</Text>
+      <Text style={styles.title}>Ingrese en detalles del sitio para acceder al modo educativo</Text>
     </View>
   );
 }
@@ -44,22 +46,24 @@ function TabBarIcon({ route, color, size }: TabBarIconProps) {
 
 export default function App() {
   return (
-    <FavoritesProvider>
-      <NavigationContainer>
-        <Tab.Navigator
+    <EduProvider>
+      <FavoritesProvider>
+        <NavigationContainer>
+          <Tab.Navigator
           screenOptions={({ route }) => ({
             tabBarIcon: (props) => (
               <TabBarIcon route={route} color={props.color} size={props.size} />
             ),
           })}
-        >
-          <Tab.Screen name="Mapa" component={MapStack} />
-          <Tab.Screen name="Favoritos" component={FavoritesScreen} />
-          <Tab.Screen name="Explorar" component={ExploreScreen} />
-          <Tab.Screen name="Educativo" component={EduScreen} />
-        </Tab.Navigator>
-      </NavigationContainer>
-    </FavoritesProvider>
+          >
+            <Tab.Screen name="Mapa" component={MapStack} />
+            <Tab.Screen name="Favoritos" component={FavoritesScreen} />
+            <Tab.Screen name="Explorar" component={ExploreScreen} />
+            <Tab.Screen name="Educativo" component={EduStack} />
+          </Tab.Navigator>
+        </NavigationContainer>
+      </FavoritesProvider>
+    </EduProvider>
   );
 }
 

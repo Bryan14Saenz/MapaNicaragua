@@ -1,0 +1,289 @@
+{
+  "catedral de leon": [
+    {
+      "year": 1747,
+      "title": "Inicio de construcción",
+      "description": "Se coloca la primera piedra de la catedral diseñada por Diego José de Porres Esquivel."
+    },
+    {
+      "year": 1814,
+      "title": "Obra concluida",
+      "description": "Se finaliza la construcción principal del templo."
+    },
+    {
+      "year": 1860,
+      "title": "Consagración",
+      "description": "Es consagrada como basílica menor por el Papa Pío IX."
+    },
+    {
+      "year": 2011,
+      "title": "UNESCO",
+      "description": "Es declarada Patrimonio de la Humanidad."
+    }
+  ],
+  "volcan masaya": [
+    {
+      "year": 1524,
+      "title": "Primeras crónicas",
+      "description": "Los conquistadores españoles lo describen como 'Boca del Infierno'."
+    },
+    {
+      "year": 1772,
+      "title": "Gran erupción",
+      "description": "Una de las erupciones más fuertes documentadas en la historia del Masaya."
+    },
+    {
+      "year": 1979,
+      "title": "Parque Nacional",
+      "description": "Se establece el Parque Nacional Volcán Masaya, el primero del país."
+    },
+    {
+      "year": 2016,
+      "title": "Reactivación",
+      "description": "Se forma un lago de lava visible en el cráter Santiago."
+    }
+  ],
+  "ruinas de leon viejo": [
+    {
+      "year": 1524,
+      "title": "Fundación",
+      "description": "Fundada por Francisco Hernández de Córdoba como la primera ciudad colonial."
+    },
+    {
+      "year": 1609,
+      "title": "Terremoto",
+      "description": "Un gran sismo y erupción del Momotombo destruyen parte de la ciudad."
+    },
+    {
+      "year": 1610,
+      "title": "Abandono",
+      "description": "La ciudad es abandonada y trasladada al sitio actual de León."
+    },
+    {
+      "year": 2000,
+      "title": "UNESCO",
+      "description": "Declarada Patrimonio de la Humanidad."
+    }
+  ],
+  "isletas de granada": [
+    {
+      "year": -20000,
+      "title": "Formación",
+      "description": "Surgen por una explosión y avalancha del volcán Mombacho."
+    },
+    {
+      "year": 1784,
+      "title": "Fuerte San Pablo",
+      "description": "Se construye para defender la ciudad de Granada de piratas."
+    },
+    {
+      "year": 1900,
+      "title": "Población",
+      "description": "Varias familias locales habitan y desarrollan actividades de pesca."
+    }
+  ],
+  "volcan mombacho": [
+    {
+      "year": 1570,
+      "title": "Avalancha",
+      "description": "Un deslizamiento sepulta pueblos indígenas en su ladera sur."
+    },
+    {
+      "year": 1885,
+      "title": "Registro de actividad",
+      "description": "Se documentan emisiones de fumarolas y sismos asociados."
+    },
+    {
+      "year": 1999,
+      "title": "Nueva especie",
+      "description": "Se descubre la salamandra endémica Bolitoglossa mombachoensis."
+    }
+  ],
+  "islas del maiz": [
+    {
+      "year": 1502,
+      "title": "Avistamiento",
+      "description": "Cristóbal Colón navega por la zona en su cuarto viaje."
+    },
+    {
+      "year": 1841,
+      "title": "Abolición de esclavitud",
+      "description": "Se proclama la emancipación de los esclavos."
+    },
+    {
+      "year": 1894,
+      "title": "Anexión",
+      "description": "Son reincorporadas oficialmente a Nicaragua bajo José Santos Zelaya."
+    }
+  ],
+  "granada": [
+    {
+      "year": 1524,
+      "title": "Fundación",
+      "description": "Hernández de Córdoba funda la ciudad de Granada."
+    },
+    {
+      "year": 1856,
+      "title": "Incendio de Walker",
+      "description": "El filibustero William Walker incendia la ciudad durante la Guerra Nacional."
+    },
+    {
+      "year": 1972,
+      "title": "Terremoto",
+      "description": "Un terremoto sacude la región, dañando parte de la ciudad."
+    }
+  ],
+  "san juan del sur": [
+    {
+      "year": 1523,
+      "title": "Exploración",
+      "description": "Andrés Niño llega a la bahía en expedición."
+    },
+    {
+      "year": 1855,
+      "title": "Ruta del oro",
+      "description": "Se convierte en puerto clave durante la fiebre del oro de California."
+    },
+    {
+      "year": 1992,
+      "title": "Tsunami",
+      "description": "Un maremoto destruye gran parte del pueblo costero."
+    }
+  ],
+  "ometepe": [
+    {
+      "year": -1500,
+      "title": "Primeros asentamientos",
+      "description": "Pueblos precolombinos habitan la isla dejando petroglifos."
+    },
+    {
+      "year": 1780,
+      "title": "Colonización",
+      "description": "Se intensifica la colonización española y se introducen haciendas."
+    },
+    {
+      "year": 2010,
+      "title": "UNESCO",
+      "description": "Es reconocida como Reserva de la Biosfera."
+    }
+  ],
+  "volcan san cristobal": [
+    {
+      "year": 1685,
+      "title": "Primer registro",
+      "description": "Se documentan erupciones en la época colonial."
+    },
+    {
+      "year": 1971,
+      "title": "Erupción",
+      "description": "Una erupción significativa arroja cenizas sobre Chinandega."
+    },
+    {
+      "year": 2012,
+      "title": "Explosiones",
+      "description": "Se producen fuertes explosiones que generan evacuaciones."
+    }
+  ],
+  "fortaleza coyotepe": [
+    {
+      "year": 1893,
+      "title": "Construcción",
+      "description": "Erigida durante la presidencia de Zelaya para defensa estratégica."
+    },
+    {
+      "year": 1934,
+      "title": "Prisión política",
+      "description": "Utilizada como prisión tras la muerte de Sandino."
+    },
+    {
+      "year": 1979,
+      "title": "Revolución",
+      "description": "Tras el triunfo sandinista deja de usarse como cárcel política."
+    }
+  ],
+  "convento san francisco": [
+    {
+      "year": 1529,
+      "title": "Fundación",
+      "description": "Se erige el convento franciscano en Granada."
+    },
+    {
+      "year": 1856,
+      "title": "Incendio Walker",
+      "description": "Es parcialmente destruido durante la invasión filibustera."
+    },
+    {
+      "year": 1989,
+      "title": "Museo",
+      "description": "Se transforma en museo de arte precolombino y colonial."
+    }
+  ],
+  "plaza revolucion": [
+    {
+      "year": 1950,
+      "title": "Centro político",
+      "description": "Se consolidan edificios gubernamentales alrededor de la plaza."
+    },
+    {
+      "year": 1979,
+      "title": "Revolución",
+      "description": "Se convierte en lugar simbólico de la Revolución Sandinista."
+    },
+    {
+      "year": 1980,
+      "title": "Actos oficiales",
+      "description": "Se utiliza para celebraciones nacionales y discursos presidenciales."
+    }
+  ],
+  "laguna de apoyeque": [
+    {
+      "year": 1200,
+      "title": "Erupción antigua",
+      "description": "Se formó tras una gran erupción del volcán Apoyeque."
+    },
+    {
+      "year": 1900,
+      "title": "Destino local",
+      "description": "Se convierte en sitio de recreación para managuas."
+    },
+    {
+      "year": 2000,
+      "title": "Protección",
+      "description": "Es declarada zona ecológica protegida."
+    }
+  ],
+  "archipielago solentiname": [
+    {
+      "year": 1966,
+      "title": "Comunidades artísticas",
+      "description": "El poeta Ernesto Cardenal funda una comunidad artística y espiritual."
+    },
+    {
+      "year": 1977,
+      "title": "Resistencia",
+      "description": "El archipiélago es escenario de resistencia contra Somoza."
+    },
+    {
+      "year": 1980,
+      "title": "Arte primitivista",
+      "description": "Se difunde mundialmente el arte primitivista solentinameño."
+    }
+  ],
+  "refugio guatuzos": [
+    {
+      "year": 1983,
+      "title": "Creación del refugio",
+      "description": "Se establece como área protegida en Río San Juan."
+    },
+    {
+      "year": 1990,
+      "title": "Conservación",
+      "description": "Se inician programas de conservación y turismo científico."
+    },
+    {
+      "year": 2004,
+      "title": "RAMSAR",
+      "description": "El humedal es incluido en la lista Ramsar de importancia internacional."
+    }
+  ]
+}

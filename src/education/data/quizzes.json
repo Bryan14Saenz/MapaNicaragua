@@ -1,0 +1,258 @@
+{
+  "catedral leon": {
+    "title": "Quiz Catedral de León",
+    "questions": [
+      {
+        "q": "¿En qué año se inició la construcción de la Catedral de León?",
+        "choices": ["1747", "1814", "2011", "1524"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿En qué año fue concluida la construcción principal?",
+        "choices": ["1747", "1814", "1860", "2011"],
+        "answerIndex": 1
+      },
+      {
+        "q": "¿Qué organismo la declaró Patrimonio de la Humanidad?",
+        "choices": ["UNESCO", "ONU", "UE", "OEA"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "volcan masaya": {
+    "title": "Quiz Volcán Masaya",
+    "questions": [
+      {
+        "q": "¿Cómo lo llamaban los conquistadores españoles?",
+        "choices": ["Boca del Infierno", "Cráter del Sol", "Fuego Eterno", "Cerro Humeante"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿En qué año se convirtió en Parque Nacional?",
+        "choices": ["1979", "1850", "2016", "1990"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué fenómeno se observó en 2016?",
+        "choices": ["Lago de lava", "Avalancha", "Erupción de cenizas", "Formación de isla"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "ruinas leon viejo": {
+    "title": "Quiz Ruinas de León Viejo",
+    "questions": [
+      {
+        "q": "¿En qué año fue fundada la ciudad de León Viejo?",
+        "choices": ["1610", "1524", "1747", "1850"],
+        "answerIndex": 1
+      },
+      {
+        "q": "¿Qué desastre natural provocó su abandono?",
+        "choices": ["Huracán", "Terremoto y erupción volcánica", "Sequía", "Inundación"],
+        "answerIndex": 1
+      },
+      {
+        "q": "¿En qué año fue declarada Patrimonio de la Humanidad por la UNESCO?",
+        "choices": ["2000", "1994", "2011", "1856"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "isletas granada": {
+    "title": "Quiz Isletas de Granada",
+    "questions": [
+      {
+        "q": "¿Cómo se formaron las Isletas de Granada?",
+        "choices": ["Erupción del Volcán Masaya", "Avalancha del Volcán Mombacho", "Tsunami", "Hundimiento tectónico"],
+        "answerIndex": 1
+      },
+      {
+        "q": "¿Qué fuerte colonial se construyó para defenderlas?",
+        "choices": ["San Pablo", "El Coyotepe", "San Francisco", "Santa María"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "volcan mombacho": {
+    "title": "Quiz Volcán Mombacho",
+    "questions": [
+      {
+        "q": "¿Qué evento natural destruyó pueblos indígenas en 1570?",
+        "choices": ["Erupción", "Avalancha", "Tsunami", "Huracán"],
+        "answerIndex": 1
+      },
+      {
+        "q": "¿Qué especie endémica se descubrió en 1999?",
+        "choices": ["Salamandra Bolitoglossa mombachoensis", "Quetzal", "Jaguar", "Orquídea negra"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "islas maiz": {
+    "title": "Quiz Islas del Maíz",
+    "questions": [
+      {
+        "q": "¿Quién navegó cerca de las islas en 1502?",
+        "choices": ["Cristóbal Colón", "Hernán Cortés", "Francisco Pizarro", "Vasco Núñez de Balboa"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué presidente reincorporó las islas a Nicaragua en 1894?",
+        "choices": ["José Santos Zelaya", "Rubén Darío", "Anastasio Somoza", "Augusto Sandino"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "granada": {
+    "title": "Quiz Ciudad de Granada",
+    "questions": [
+      {
+        "q": "¿Quién fundó Granada en 1524?",
+        "choices": ["Francisco Hernández de Córdoba", "Cristóbal Colón", "Gil González Dávila", "William Walker"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué hizo William Walker en 1856?",
+        "choices": ["Fundó un puerto", "Incendió la ciudad", "Construyó un fuerte", "Descubrió oro"],
+        "answerIndex": 1
+      }
+    ]
+  },
+  "san juan del sur": {
+    "title": "Quiz San Juan del Sur",
+    "questions": [
+      {
+        "q": "¿Qué explorador llegó en 1523?",
+        "choices": ["Andrés Niño", "Colón", "Hernández de Córdoba", "Vasco Núñez"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué función tuvo durante la fiebre del oro?",
+        "choices": ["Puerto de paso", "Centro minero", "Base militar", "Capital regional"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "ometepe": {
+    "title": "Quiz Isla de Ometepe",
+    "questions": [
+      {
+        "q": "¿Qué forma tiene Ometepe?",
+        "choices": ["Dos volcanes gemelos", "Un cráter gigante", "Cordillera", "Llanura"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué organismo la declaró Reserva de la Biosfera en 2010?",
+        "choices": ["UNESCO", "ONU", "OEA", "Banco Mundial"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "volcan san cristobal": {
+    "title": "Quiz Volcán San Cristóbal",
+    "questions": [
+      {
+        "q": "¿Cuál es la característica principal del San Cristóbal?",
+        "choices": ["Es el más alto de Nicaragua", "Está inactivo", "Es un lago", "Es el más pequeño"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué año tuvo explosiones que causaron evacuaciones?",
+        "choices": ["2012", "1971", "1850", "1999"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "fortaleza coyotepe": {
+    "title": "Quiz Fortaleza El Coyotepe",
+    "questions": [
+      {
+        "q": "¿Quién ordenó construir la fortaleza?",
+        "choices": ["José Santos Zelaya", "William Walker", "Sandino", "Rubén Darío"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿En qué año dejó de ser usada como prisión política?",
+        "choices": ["1979", "1964", "1893", "1990"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "convento san francisco": {
+    "title": "Quiz Convento de San Francisco",
+    "questions": [
+      {
+        "q": "¿En qué año se fundó el convento?",
+        "choices": ["1529", "1747", "1610", "1856"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué ocurrió en 1856 con William Walker?",
+        "choices": ["Lo incendió", "Lo convirtió en palacio", "Lo amplió", "Lo destruyó un terremoto"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "plaza revolucion": {
+    "title": "Quiz Plaza de la Revolución",
+    "questions": [
+      {
+        "q": "¿Qué evento histórico se conmemora en la Plaza en 1979?",
+        "choices": ["Revolución Sandinista", "Fundación de Managua", "Independencia", "Terremoto"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué función cumple actualmente?",
+        "choices": ["Actos oficiales", "Mercado", "Puerto", "Centro comercial"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "laguna de apoyeque": {
+    "title": "Quiz Laguna de Apoyeque",
+    "questions": [
+      {
+        "q": "¿Cómo se formó la laguna?",
+        "choices": ["Explosión volcánica", "Meteorito", "Río desbordado", "Deshielo"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿En qué año fue declarada zona protegida?",
+        "choices": ["2000", "1900", "1850", "2010"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "archipielago solentiname": {
+    "title": "Quiz Archipiélago Solentiname",
+    "questions": [
+      {
+        "q": "¿Qué poeta fundó la comunidad artística en 1966?",
+        "choices": ["Ernesto Cardenal", "Rubén Darío", "Gioconda Belli", "Pablo Antonio Cuadra"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué estilo artístico se hizo famoso en Solentiname?",
+        "choices": ["Arte primitivista", "Cubismo", "Realismo mágico", "Barroco"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  "refugio guatuzos": {
+    "title": "Quiz Refugio Los Guatuzos",
+    "questions": [
+      {
+        "q": "¿En qué año fue creado el refugio?",
+        "choices": ["1983", "2004", "1990", "1979"],
+        "answerIndex": 0
+      },
+      {
+        "q": "¿Qué tratado internacional lo reconoció como humedal importante?",
+        "choices": ["RAMSAR", "UNESCO", "OEA", "ONU"],
+        "answerIndex": 0
+      }
+    ]
+  }
+}
+
