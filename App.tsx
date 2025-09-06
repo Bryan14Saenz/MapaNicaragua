@@ -7,6 +7,7 @@ import FavoritesScreen from "./src/screen/FavoritesScreen";
 import { FavoritesProvider } from "./src/favorites/FavoritesContext";
 import EduStack from "./src/education/EduStack";
 import { EduProvider } from "./src/education/EduContext";
+import ExploreStack from "./src/screen/ExploreStack";
 
 const Tab = createBottomTabNavigator();
 
@@ -14,14 +15,6 @@ interface TabBarIconProps {
   readonly route: any;
   readonly color: string;
   readonly size: number;
-}
-
-function ExploreScreen() {
-  return (
-    <View style={styles.centered}>
-      <Text style={styles.title}>Modo Explorador (pronto)</Text>
-    </View>
-  );
 }
 
 function EduScreen() {
@@ -58,7 +51,7 @@ export default function App() {
           >
             <Tab.Screen name="Mapa" component={MapStack} />
             <Tab.Screen name="Favoritos" component={FavoritesScreen} />
-            <Tab.Screen name="Explorar" component={ExploreScreen} />
+            <Tab.Screen name="Explorar" component={ExploreStack} />
             <Tab.Screen name="Educativo" component={EduStack} />
           </Tab.Navigator>
         </NavigationContainer>
