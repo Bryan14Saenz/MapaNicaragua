@@ -1,19 +1,41 @@
 import { WebView } from "react-native-webview";
-import { useState } from "react";
-import { View, TextInput, StyleSheet } from "react-native";
+import { useEffect, useMemo, useState } from "react";
+import { View, TextInput, StyleSheet, TouchableOpacity, Text } from "react-native";
 import lugares from "../data/lugares.json";
 import { Picker } from "@react-native-picker/picker";
+import { getUserSites, UserSite } from "../data/userSites";
+import { useIsFocused } from "@react-navigation/native";
 
 export default function MapScreen({ navigation }: any) {
+  const isFocused = useIsFocused();
   const [query, setQuery] = useState("");
   const [categoría, setCategoría] = useState<string>("");
   const [departamento, setDepartamento] = useState<string>("");
+  const [userSites, setUserSites] = useState<UserSite[]>([]);
+
+  // Cargar sitios del usuario cuando la pantalla gana foco
+  useEffect(() => {
+    let mounted = true;
+    async function load() {
+      const data = await getUserSites();
+      if (mounted) setUserSites(data);
+    }
+    if (isFocused) load();
+    return () => {
+      mounted = false;
+    };
+  }, [isFocused]);
+
+  // Fusionar sitios base + del usuario
+  const allSites = useMemo(() => {
+    return [...lugares, ...userSites];
+  }, [userSites]);
 
   // Obtener categorías y departamentos únicos
-  const categorías = Array.from(new Set(lugares.map((l) => l.categoría)));
-  const departamentos = Array.from(new Set(lugares.map((l) => l.departamento)));
+  const categorías = Array.from(new Set(allSites.map((l) => l.categoría)));
+  const departamentos = Array.from(new Set(allSites.map((l) => l.departamento)));
 
-  const filtered = lugares.filter((site) => {
+  const filtered = allSites.filter((site) => {
     const matchNombre = site.nombre.toLowerCase().includes(query.toLowerCase());
     const matchCategoría = categoría ? site.categoría === categoría : true;
     const matchDepartamento = departamento
@@ -97,13 +119,21 @@ export default function MapScreen({ navigation }: any) {
           const msg = event.nativeEvent.data;
           if (msg.startsWith("site:")) {
             const siteId = msg.replace("site:", "");
-            const siteObj = lugares.find((l) => l.id === siteId);
+            const siteObj = allSites.find((l) => l.id === siteId);
             if (siteObj) {
               navigation.navigate("Detalle", { site: siteObj });
             }
           }
         }}
       />
+      {/* Botón flotante para agregar sitio */}
+      <TouchableOpacity
+        style={styles.fab}
+        onPress={() => navigation.navigate("AgregarSitio")}
+        accessibilityRole="button"
+      >
+        <Text style={styles.fabText}>＋</Text>
+      </TouchableOpacity>
       <View style={styles.searchBar}>
         <TextInput
           style={styles.input}
@@ -170,5 +200,26 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     color: "#4B5563",
     backgroundColor: "#f3f4f6",
+  },
+  fab: {
+    position: "absolute",
+    bottom: 80,
+    right: 16,
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: "#2563eb",
+    alignItems: "center",
+    justifyContent: "center",
+    shadowColor: "#000",
+    shadowOpacity: 0.2,
+    shadowRadius: 6,
+    elevation: 4,
+  },
+  fabText: {
+    color: "#fff",
+    fontSize: 28,
+    lineHeight: 32,
+    marginTop: -2,
   },
 });
