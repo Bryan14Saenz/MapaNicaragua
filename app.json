@@ -16,6 +16,11 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.mapapp.nicaragua",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
       "adaptiveIcon": {
         "foregroundImage": "./assets/Logo.png",
         "backgroundColor": "#000000"
@@ -24,6 +29,12 @@
     },
     "web": {
       "favicon": "./assets/Logo.svg"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e7473f2f-5f2e-482f-a220-d5f4d75d8148"
+      }
+    },
+    "owner": "base14"
   }
 }
